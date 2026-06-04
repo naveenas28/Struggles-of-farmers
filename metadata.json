@@ -1,0 +1,6 @@
+{
+  "name": "FarmCare Connect",
+  "description": "AI-powered smart farming ecosystem connecting farmers directly to markets, providing disease detection, real-time weather wisdom, localized voice AI, and regional schemes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
